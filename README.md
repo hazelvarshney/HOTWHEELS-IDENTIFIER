@@ -1,4 +1,4 @@
-# CEAM_week1_- DESK OBJECT CLASSIFIER
+# DESK OBJECT CLASSIFIER - CEAM
 
 This is a simple demonstration of a machine learning model, which classifies which hotwheels car I have on my desk.
 
